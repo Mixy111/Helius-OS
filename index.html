@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helius OS — The Runtime for Solana</title>
+  <meta name="description" content="Helius OS is a concept for a single runtime that unifies RPC access, enhanced data, real-time events, and fee intelligence for Solana builders." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=Sora:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <svg class="mark-defs" aria-hidden="true">
+    <defs>
+      <linearGradient id="rayGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffb454"/>
+        <stop offset="1" stop-color="#ff5a2e"/>
+      </linearGradient>
+      <symbol id="helios-mark" viewBox="0 0 200 200">
+        <g fill="url(#rayGrad)">
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(0 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(45 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(90 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(135 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(180 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(225 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(270 100 100)"/>
+          <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(315 100 100)"/>
+        </g>
+        <circle cx="100" cy="100" r="34" class="mark-hole"/>
+        <circle cx="100" cy="100" r="34" fill="none" stroke="url(#rayGrad)" stroke-width="2" opacity="0.55"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <svg class="mark mark--sm"><use href="#helios-mark"/></svg>
+        <span class="wordmark">Helius<strong>OS</strong></span>
+      </a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#core">Core</a>
+        <a href="#why">Why Now</a>
+        <a href="#built-for">Built For</a>
+      </div>
+      <a class="btn btn--ghost btn--sm" href="#access">Request Access</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="status-pill"><span class="dot"></span> Runtime Build 1.0 — Solana Mainnet</p>
+          <h1 class="hero-title">
+            <span class="reveal" style="--d:0s">The Operating</span>
+            <span class="reveal" style="--d:0.08s">Layer for</span>
+            <span class="reveal accent-text" style="--d:0.16s">Solana.</span>
+          </h1>
+          <p class="hero-sub reveal" style="--d:0.26s">One runtime for RPC access, enhanced data, real-time events, and fee intelligence — built for a chain that never slows down to wait for its infrastructure.</p>
+          <div class="hero-actions reveal" style="--d:0.34s">
+            <a href="#core" class="btn btn--primary">Explore the Runtime</a>
+            <a href="#overview" class="btn btn--ghost">Read the Architecture</a>
+          </div>
+        </div>
+        <div class="hero-graphic" aria-hidden="true">
+          <div class="orb-glow"></div>
+          <svg class="mark mark--hero spin-slow"><use href="#helios-mark"/></svg>
+        </div>
+      </div>
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>RPC NODES</span><span>ENHANCED APIS</span><span>REAL-TIME WEBHOOKS</span><span>PRIORITY FEES</span><span>COMPRESSED STATE</span><span>DAS INDEXING</span>
+          <span>RPC NODES</span><span>ENHANCED APIS</span><span>REAL-TIME WEBHOOKS</span><span>PRIORITY FEES</span><span>COMPRESSED STATE</span><span>DAS INDEXING</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview" data-reveal>
+      <div class="section-head">
+        <span class="section-index">01</span>
+        <h2>One runtime replaces the patchwork.</h2>
+      </div>
+      <div class="overview-grid">
+        <p class="lead">
+          Helius OS is a concept for a single runtime that carries every Solana
+          application's core dependencies — RPC access, real-time data,
+          enhanced APIs, and transaction tooling — instead of a shelf of
+          disconnected vendors a team has to wire together by hand and keep
+          alive at 2am when one of them falls over.
+        </p>
+        <svg class="diagram" viewBox="0 0 320 220" aria-hidden="true">
+          <g stroke="var(--line-strong)" stroke-width="1.5" fill="none">
+            <path d="M60 110 H150" />
+            <path d="M150 110 V50 H250" />
+            <path d="M150 110 V170 H250" />
+            <path d="M150 110 H250" />
+          </g>
+          <circle class="node" cx="60" cy="110" r="7"/>
+          <circle class="node node--core" cx="150" cy="110" r="11"/>
+          <circle class="node" cx="250" cy="50" r="6"/>
+          <circle class="node" cx="250" cy="110" r="6"/>
+          <circle class="node" cx="250" cy="170" r="6"/>
+          <circle class="packet" cx="60" cy="110" r="3.5"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" id="core" data-reveal>
+      <div class="section-head">
+        <span class="section-index">02</span>
+        <h2>Four systems, one kernel.</h2>
+      </div>
+      <div class="bento">
+        <article class="bento-card bento-card--lg">
+          <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="20" r="4" fill="currentColor"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6" stroke="currentColor" stroke-width="2"/></svg>
+          <h3>RPC &amp; Node Layer</h3>
+          <p>Globally distributed nodes with automatic failover, so every request lands on infrastructure that's actually healthy — not whichever endpoint happened to answer first.</p>
+        </article>
+        <article class="bento-card">
+          <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="8" width="28" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="20" width="28" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="32" width="14" height="4" rx="1" fill="currentColor"/></svg>
+          <h3>Enhanced Data Engine</h3>
+          <p>Decoded, structured views into accounts, tokens, and compressed NFTs. Query meaning, not raw bytes.</p>
+        </article>
+        <article class="bento-card">
+          <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 0 1 24 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 20a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="24" r="3" fill="currentColor"/></svg>
+          <h3>Signal Grid</h3>
+          <p>Real-time webhooks push on-chain events the moment they happen. No polling, no missed state changes.</p>
+        </article>
+        <article class="bento-card bento-card--wide">
+          <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 L16 14 L24 22 L34 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="8" r="2.5" fill="currentColor"/></svg>
+          <h3>Fee Compass</h3>
+          <p>Live priority-fee estimation that keeps transactions landing during congestion, not just when the network is quiet.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--terminal" id="why" data-reveal>
+      <div class="section-head">
+        <span class="section-index">03</span>
+        <h2>Why this decade needs it.</h2>
+      </div>
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+          <span class="terminal-title">status.log</span>
+        </div>
+        <pre class="terminal-body"><code>$ status --solana-infra
+&gt; rpc_provider_a ......... rate-limited (429)
+&gt; indexer_b .............. falling behind head
+&gt; webhook_c .............. silently dropped an event
+&gt; fee_estimator_d ........ stale, congestion blind
+
+&gt; diagnosis: the stack is fragmented across vendors
+&gt;            with no shared source of truth.
+
+&gt; helius_os .............. one runtime, one contract
+$ <span class="cursor">_</span></code></pre>
+      </div>
+    </section>
+
+    <section class="section" id="built-for" data-reveal>
+      <div class="section-head">
+        <span class="section-index">04</span>
+        <h2>Built for the builders who can't wait on infra.</h2>
+      </div>
+      <ul class="stagger-list">
+        <li>
+          <span class="num">01</span>
+          <span class="label">Wallet &amp; Exchange Teams</span>
+          <p>Need dependable balance and transaction history at a scale their own node fleet was never sized for.</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <span class="label">DeFi Protocols</span>
+          <p>Depend on fast, accurate account state precisely when markets are moving too fast to double-check it.</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <span class="label">NFT &amp; Compression-Heavy Apps</span>
+          <p>Need indexed, decoded views of compressed state instead of parsing raw account bytes by hand.</p>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <span class="label">Infrastructure Builders</span>
+          <p>Want a foundation to build on, not one more vendor relationship to babysit at 2am.</p>
+        </li>
+        <li>
+          <span class="num">05</span>
+          <span class="label">Solo Developers &amp; Small Teams</span>
+          <p>Need production-grade access to the chain without a dedicated infrastructure hire.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section--closing" id="access" data-reveal>
+      <h2>Stop stitching infrastructure. Start shipping.</h2>
+      <p>Helius OS is a concept for the runtime Solana builders have been assembling by hand for years — reimagined as one coherent system.</p>
+      <a href="#top" class="btn btn--primary btn--lg">Back to the Top</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="brand brand--footer" href="#top">
+        <svg class="mark mark--sm"><use href="#helios-mark"/></svg>
+        <span class="wordmark">Helius<strong>OS</strong></span>
+      </a>
+      <p class="footer-note">A runtime concept for Solana infrastructure. Not an official product.</p>
+      <p class="footer-meta">Concept — 2026</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

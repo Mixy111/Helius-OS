@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb454"/>
+      <stop offset="1" stop-color="#ff5a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="40" fill="#0d0a08"/>
+  <g fill="url(#g)">
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(0 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(45 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(90 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(135 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(180 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(225 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(270 100 100)"/>
+    <path d="M100,22 C108,22 112,34 108,44 L102,60 C101,63 99,63 98,60 L92,44 C88,34 92,22 100,22 Z" transform="rotate(315 100 100)"/>
+  </g>
+  <circle cx="100" cy="100" r="34" fill="#0d0a08"/>
+  <circle cx="100" cy="100" r="34" fill="none" stroke="url(#g)" stroke-width="2" opacity="0.55"/>
+</svg>
